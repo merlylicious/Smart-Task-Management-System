@@ -1,6 +1,6 @@
 # TaskFlow — Smart Task Management System
 
-A responsive **full-stack task management web application** built with **PHP, Vanilla JavaScript, CSS and SQLite**, developed by **Amir Syahmi @ merlylicious** as a software engineering portfolio project.
+A responsive **full-stack task management web application** built with **PHP, Vanilla JavaScript, CSS and SQLite**, developed by **Amir Syahmi @ merlylicious**.
 
 ## Preview
 
