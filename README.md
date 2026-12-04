@@ -2,7 +2,7 @@
 
 A responsive **full-stack task management web application** designed to improve personal productivity, task organization and deadline management.
 
-Developed by **Amir Syahmi @ merlylicious** as a software engineering portfolio project.
+Developed by **Amir Syahmi @ merlylicious**.
 
 ![PHP](https://img.shields.io/badge/PHP-8.1%2B-777BB4?logo=php&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E?logo=javascript&logoColor=black)
@@ -710,11 +710,8 @@ This project demonstrates the practical implementation of:
 
 **Amir Syahmi @ merlylicious**
 
-Software Developer | Computer Science Student
-
 - GitHub: [merlylicious](https://github.com/merlylicious)
 
-Developed as an independent software engineering portfolio project to demonstrate practical full-stack development, problem-solving and system design capabilities.
 
 ---
 
