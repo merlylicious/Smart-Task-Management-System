@@ -2,28 +2,13 @@
 
 A responsive **full-stack task management web application** built with **PHP, Vanilla JavaScript, CSS and SQLite**, developed by **Amir Syahmi @ merlylicious** as a software engineering portfolio project.
 
-## Application Preview
+## Preview
 
-### Dashboard
-A comprehensive overview of tasks, priorities, deadlines and completion progress.
-
-![TaskFlow Dashboard](screenshots/dashboard.png)
-
-### Task Management
-Create, edit and organize tasks with custom priorities and due dates.
-
-![Task Management](screenshots/create-task.png)
-
-### Completed Tasks
-Track completed tasks and monitor overall productivity.
-
-![Completed Tasks](screenshots/completed-tasks.png)
-
-### Mobile Responsive Design
-TaskFlow provides a responsive interface optimized for mobile devices.
-
-<img src="screenshots/mobile-view.png" alt="TaskFlow Mobile View" width="320">
-
+![Preview](screenshots/1.png)
+![Preview](screenshots/2.png)
+![Preview](screenshots/3.png)
+![Preview](screenshots/4.png)
+![Preview](screenshots/5.png)
 
 ## Features
 
@@ -46,12 +31,12 @@ TaskFlow provides a responsive interface optimized for mobile devices.
 ## Quick Start
 
 ```bash
-# Clone your repository
- git clone https://github.com/merlylicious/Smart-Task-Management-System.git
- cd Smart-Task-Management-System
+# Clone the repository
+git clone https://github.com/merlylicious/Smart-Task-Management-System.git
+cd Smart-Task-Management-System
 
 # Start PHP development server
- php -S localhost:8000
+php -S localhost:8000
 ```
 
 Open **http://localhost:8000** in your browser. The SQLite database is created automatically on first use.
@@ -71,8 +56,10 @@ Smart-Task-Management-System/
 │   └── .gitkeep          # SQLite database stored here at runtime
 ├── lib/
 │   └── bootstrap.php     # Database setup and input validation
+├── screenshots/          # Application screenshots
 ├── index.php             # Application entry point
 ├── .gitignore
+├── LICENSE
 └── README.md
 ```
 
